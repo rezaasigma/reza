@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "profile-pic",
+      "description": "Profile picture for Muhammad Thoriza Ma'ali",
+      "imageUrl": "public/profil.JPG",
+      "imageHint": "man in suit"
+    },
+    {
+      "id": "map",
+      "description": "Stylized world map",
+      "imageUrl": "https://picsum.photos/seed/map/1200/800",
+      "imageHint": "world map"
+    },
+    {
+      "id": "proj-game-platformer-1",
+      "description": "2D Platformer game screenshot",
+      "imageUrl": "public/game.jpg",
+      "imageHint": "pixel art game"
+    },
+    {
+      "id": "proj-game-platformer-2",
+      "description": "2D Platformer game second screenshot",
+      "imageUrl": "public/game.jpg",
+      "imageHint": "2d game level"
+    },
+    {
+      "id": "proj-3d-school-1",
+      "description": "3D model of a school",
+      "imageUrl": "public/sekolah.jpg",
+      "imageHint": "building render"
+    },
+    {
+      "id": "proj-3d-school-2",
+      "description": "3D model of a school, alternate view",
+      "imageUrl": "public/sekolah.jpg",
+      "imageHint": "3d architecture"
+    },
+    {
+      "id": "proj-web-pendaftaran-1",
+      "description": "Online registration website screenshot",
+      "imageUrl": "public/ppdb.jpg",
+      "imageHint": "web form"
+    },
+    {
+      "id": "proj-web-pendaftaran-2",
+      "description": "Online registration website dashboard",
+      "imageUrl": "public/ppdb.jpg",
+      "imageHint": "admin dashboard"
+    },
+    {
+      "id": "proj-toko-online-1",
+      "description": "E-commerce store homepage",
+      "imageUrl": "public/toko.png",
+      "imageHint": "online shop"
+    },
+    {
+      "id": "proj-toko-online-2",
+      "description": "E-commerce store product page",
+      "imageUrl": "public/toko.png",
+      "imageHint": "product page"
+    },
+    {
+      "id": "proj-video-promosi-1",
+      "description": "Thumbnail for a promotional video",
+      "imageUrl": "public/editor.png",
+      "imageHint": "video edit"
+    },
+    {
+      "id": "proj-video-promosi-2",
+      "description": "Another scene from the promotional video",
+      "imageUrl": "public/editor.png",
+      "imageHint": "motion graphics"
+    }
+  ]
+}
